@@ -1,8 +1,86 @@
-<!doctype html><html lang="en"><head><title>Phonemera for Windows</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;background:#0A0E14;color:#EEF2F7;font:17px/1.65 system-ui,sans-serif}main{max-width:680px;margin:auto;padding:64px 24px}h1{line-height:1.15;font-size:2.4rem}p,li{color:#A3AEBF}b,strong{color:#EEF2F7}a{color:#2BF59B}.button{display:inline-block;margin:16px 0;padding:14px 24px;border-radius:14px;background:#2BF59B;color:#04150D;font-weight:600;text-decoration:none}</style></head><body><main>
-<h1>Phonemera for Windows</h1>
-<p>Use your Android phone as a Wi-Fi webcam. Install this app on your PC, then pair it with the Phonemera app on your phone.</p>
-<a class="button" href="https://github.com/hermilanastacio/phonemera-site/releases/download/v0.1.0/Phonemera.Setup.0.1.0.exe">Download Setup.exe</a>
-<ol><li>Install and open Phonemera on your PC.</li><li>Click the tray icon and choose <b>Show pairing QR</b>.</li><li>Scan the code with the Phonemera app on your phone.</li><li>Choose <b>Phonemera</b> as the camera in your video app.</li></ol>
-<p>Your phone and PC must be on the same Wi-Fi network.</p>
-<p><a href="privacy.html">Privacy policy</a> · <a href="mailto:dev.hermil@gmail.com">Support</a></p>
-</main></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phonemera for Windows</title>
+<meta name="description" content="Use your Android phone as a Wi-Fi webcam for your Windows PC.">
+<meta name="theme-color" content="#0A0E14">
+<meta property="og:title" content="Phonemera for Windows">
+<meta property="og:description" content="Use your Android phone as a Wi-Fi webcam for your Windows PC.">
+<meta property="og:image" content="https://hermilanastacio.github.io/phonemera-site/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.png" type="image/png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34">Phonemera</a>
+  <nav aria-label="Main"><a href="index.html#setup">Setup</a><a href="index.html#features">Features</a><a href="index.html#pro">Free and Pro</a></nav>
+  <a class="button" href="https://github.com/hermilanastacio/phonemera-site/releases/download/v0.1.0/Phonemera.Setup.0.1.0.exe"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg>Download</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+  <h1>Phonemera</h1>
+  <p class="lede">Turn your <b>Android phone</b> into your <b>PC webcam</b>. Pair once over <b>Wi-Fi</b>, then pick it as the camera in your video app.</p>
+  <div class="get"><a class="button big" href="https://github.com/hermilanastacio/phonemera-site/releases/download/v0.1.0/Phonemera.Setup.0.1.0.exe"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg>Download for Windows</a><span>Version 0.1.0, 93 MB</span></div>
+  <div class="stage" id="demo">
+    <div class="window">
+      <div class="bar">Video call<i aria-hidden="true"><svg class="stroke" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg><svg class="stroke" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5z"/></svg><svg class="stroke" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></i></div>
+      <div class="cols">
+        <div class="feed"><img src="assets/feed.webp" width="1640" height="916" alt="Webcam view of a person in headphones making a peace sign, streamed from a phone"><span class="mark"><svg width="16" height="16" viewBox="0 0 64 64" aria-hidden="true"><path fill="#fff" fill-rule="evenodd" d="M32 5.75a26.25 26.25 0 1 1 0 52.5a26.25 26.25 0 1 1 0-52.5zM32 16.4a15.6 15.6 0 1 0 0 31.2a15.6 15.6 0 1 0 0-31.2z"/><circle cx="32" cy="32" r="7.8" fill="#fff"/></svg>Powered by Phonemera</span></div>
+        <div class="side">
+          <h2>Camera</h2>
+          <div class="device"><svg width="18" height="18" viewBox="0 0 64 64" aria-hidden="true"><path fill="#2BF59B" fill-rule="evenodd" d="M32 5.75a26.25 26.25 0 1 1 0 52.5a26.25 26.25 0 1 1 0-52.5zM32 16.4a15.6 15.6 0 1 0 0 31.2a15.6 15.6 0 1 0 0-31.2z"/><circle cx="32" cy="32" r="7.8" fill="#2BF59B"/></svg>Phonemera<span id="live" aria-live="polite">Live 480p</span></div>
+          <fieldset><legend>Video quality</legend><label class="q"><input type="radio" name="q" value="1080p"><span><strong>1080p</strong><small>Full HD</small></span><em>Pro</em></label><label class="q"><input type="radio" name="q" value="720p"><span><strong>720p</strong><small>HD</small></span><em>Pro</em></label><label class="q"><input type="radio" name="q" value="480p" checked><span><strong>480p</strong><small>Free, with watermark</small></span></label></fieldset>
+        </div>
+      </div>
+    </div>
+    <div class="phone" aria-hidden="true"><div class="screen"><img src="assets/feed.webp" alt=""><span class="badge">LIVE</span><div class="ctl"><span><svg class="stroke" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8.5a1.5 1.5 0 0 1 1.5-1.5h2.5l1.8-2.5h6.4L17 7h2.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zM9 12.5a3 3 0 0 1 5.6-1.5M15 13.5a3 3 0 0 1-5.6 1.5M14.8 9.3v1.9h-1.9M9.2 16.7v-1.9h1.9"/></svg></span><span class="rec"></span><span><svg class="stroke" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg></span></div></div></div>
+  </div>
+</div></div>
+
+<section class="block" id="setup"><div class="wrap setup">
+  <div>
+    <h2>Set up in four steps</h2>
+    <ol class="steps">
+      <li><span>Install and open <b>Phonemera</b> on your PC.</span></li>
+      <li><span>Click the tray icon and choose <b>Show pairing QR</b>.</span></li>
+      <li><span>Scan the code with the Phonemera app on your phone.</span></li>
+      <li><span>Choose <b>Phonemera</b> as the camera in your video app.</span></li>
+    </ol>
+    <p class="note">Your phone and PC must be on the same Wi-Fi network.</p>
+  </div>
+  <div class="desk" role="img" aria-label="The Phonemera pairing window with a QR code, and the tray menu with Show pairing QR selected">
+    <div class="pair"><div class="bar"><svg width="16" height="16" viewBox="0 0 64 64" aria-hidden="true"><path fill="#2BF59B" fill-rule="evenodd" d="M32 5.75a26.25 26.25 0 1 1 0 52.5a26.25 26.25 0 1 1 0-52.5zM32 16.4a15.6 15.6 0 1 0 0 31.2a15.6 15.6 0 1 0 0-31.2z"/><circle cx="32" cy="32" r="7.8" fill="#2BF59B"/></svg>Phonemera<i><svg class="stroke" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></i></div><div class="in"><div class="code"><img src="assets/qr.svg" alt=""><span><svg width="28" height="28" viewBox="0 0 64 64" aria-hidden="true"><path fill="#0A0E14" fill-rule="evenodd" d="M32 5.75a26.25 26.25 0 1 1 0 52.5a26.25 26.25 0 1 1 0-52.5zM32 16.4a15.6 15.6 0 1 0 0 31.2a15.6 15.6 0 1 0 0-31.2z"/><circle cx="32" cy="32" r="7.8" fill="#0A0E14"/></svg></span></div><p>Scan with the Phonemera app on your phone</p></div></div>
+    <div class="menu"><div class="st">Waiting for phone</div><div class="on"><svg class="stroke" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></svg>Show pairing QR</div><div><svg class="stroke" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8.5M6.3 6.8a8 8 0 1 0 11.4 0"/></svg>Start with Windows</div><div><svg class="stroke" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Quit</div></div>
+  </div>
+</div></section>
+
+<section class="block" id="features"><div class="wrap">
+  <h2>Set it up once, then forget it’s there</h2>
+  <dl class="facts"><div><dt>Pair once</dt><dd>Scan one QR code. Next time, the app opens straight to your last PC.</dd></div><div><dt>Keeps going when your phone is locked</dt><dd>A notification on your phone lets you stop the stream at any time.</dd></div><div><dt>Portrait or landscape</dt><dd>Prop your phone up either way.</dd></div><div><dt>Reconnects by itself</dt><dd>If the Wi-Fi drops, Phonemera picks the stream back up.</dd></div><div><dt>Stays on your network</dt><dd>Video goes straight from your phone to your PC, encrypted. No account and no cloud server.</dd></div><div><dt>Video only</dt><dd>Phonemera never uses your phone’s microphone. Keep the mic you already have.</dd></div></dl>
+</div></section>
+
+<section class="block" id="pro"><div class="wrap">
+  <h2>Free to use. Pay once for Full HD.</h2>
+  <table><thead><tr><th scope="col"><span style="position:absolute;clip-path:inset(50%)">Feature</span></th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+  <tbody><tr><th scope="row">Best video quality</th><td>480p</td><td>1080p Full HD</td></tr><tr><th scope="row">Watermark</th><td>Small, in the corner</td><td>None</td></tr><tr><th scope="row">Time limit</th><td>None</td><td>None</td></tr><tr><th scope="row">Ads</th><td>None</td><td>None</td></tr><tr><th scope="row">Payment</th><td>Free</td><td>One time, in the Android app</td></tr></tbody></table>
+</div></section>
+
+<section class="block"><div class="wrap end">
+  <div><img src="assets/icon.png" alt="" width="104" height="104"><h2>Your next webcam is already in your pocket</h2></div>
+  <a class="button big" href="https://github.com/hermilanastacio/phonemera-site/releases/download/v0.1.0/Phonemera.Setup.0.1.0.exe"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></svg>Download for Windows</a>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Phonemera by Atlas Prime Core</span><a href="privacy.html">Privacy policy</a><a href="mailto:dev.hermil@gmail.com">Support</a></div></footer>
+<script>
+// Hero demo: Pro qualities remove the watermark, as in the app.
+document.getElementById('demo').addEventListener('change', (e) => {
+  document.getElementById('live').textContent = 'Live ' + e.target.value;
+  e.currentTarget.classList.toggle('pro', e.target.value !== '480p');
+});
+document.querySelector('input[value="480p"]').checked = true;
+</script>
+</body>
+</html>
