@@ -106,7 +106,6 @@ video.video{padding:0;border-style:solid}
 .benefits .visual{height:340px;margin-bottom:22px}
 .benefits p,.steps p{color:var(--text2)}
 .benefits h3+p,.steps h3+p{margin-top:6px}
-.shot{place-items:start center}
 .benefits .visual{position:relative}
 /* The hero phone again: .rig stands in for the .scene, so the same cqw sizes work. */
 .rig{--w:780px;position:absolute;top:36px;left:calc(50% - var(--w)*.195);width:var(--w);container-type:inline-size}
@@ -158,14 +157,28 @@ video.video{padding:0;border-style:solid}
 .steps h3::before{content:counter(step);display:block;margin-bottom:6px;color:var(--live)}
 .steps p{font-size:16px}
 .steps li>a{display:inline-block;margin-top:12px;font-size:15px;font-weight:500}
-.file{display:grid;justify-items:center;gap:14px;text-align:center}
-.file img,.launcher img{border-radius:22%}
-.file p{font-size:14px}
-.file b{display:block;color:var(--text);font-weight:600}
-.launcher{display:grid;justify-items:center;gap:10px;font-size:14px}
-.steps .wide{place-items:center}
-.steps .wide img{width:100%;height:100%;object-fit:cover}
-.steps .fill img{width:100%}
+.laptop{position:relative;width:calc(100% - 52px);max-width:290px;padding:6px 6px 8px;border:1px solid var(--edge);border-bottom:0;border-radius:11px 11px 0 0;background:#05070B}
+.laptop img{width:100%;border-radius:4px}
+.laptop::before,.laptop::after{content:"";position:absolute;top:100%}
+.laptop::before{left:-16px;right:-16px;height:9px;border-radius:2px 2px 9px 9px;background:var(--edge)}
+.laptop::after{left:50%;width:44px;height:4px;translate:-50%;border-radius:0 0 5px 5px;background:var(--line)}
+.steps .scene{width:100%;max-width:318px;aspect-ratio:1/.75}
+.steps .handset{left:30.5cqw;top:49cqw;scale:.8;transform-origin:top}
+.steps .tripod{left:40cqw;top:63cqw;scale:.53;transform-origin:top}
+.scene .laptop{position:absolute;top:3cqw;left:7cqw;width:86cqw;max-width:none}
+.scene .laptop::before{left:-9px;right:-9px}
+.scan{position:relative}
+.scan .laptop{position:absolute;top:28px;left:calc(50% - 124px);width:200px}
+.scan .laptop::before{left:-9px;right:-9px}
+.scanner{position:absolute;bottom:-14px;left:calc(50% + 6px);width:120px;height:184px;padding-top:12px;overflow:hidden;border:5px solid #05070B;border-radius:20px;outline:1px solid var(--edge);background:#12171F;box-shadow:0 10px 30px #000000CC}
+.scanner img{width:100%}
+.home{place-items:start center}
+.launcher{width:196px;height:300px;margin-top:18px;padding:6px 14px;border:5px solid #05070B;border-radius:28px;outline:1px solid var(--edge);background:linear-gradient(#16352F,var(--raised) 70%)}
+.launcher p{margin-bottom:8px;color:var(--text);font:600 26px/1.2 var(--display);text-align:center}
+.launcher div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 0;place-items:start center}
+.launcher i{width:38px;height:38px;margin-top:7px;border-radius:11px;background:#EEF2F71F}
+.launcher span{display:grid;justify-items:center;gap:7px;color:var(--text);font-size:11px;font-weight:600;line-height:1}
+.launcher img{border-radius:22%;box-shadow:0 0 0 2px var(--live)}
 
 /* 6. Quality: column widths are the real frame widths */
 .frames{display:grid;grid-template-columns:repeat(3,1fr);column-gap:28px;margin-bottom:28px}
@@ -317,6 +330,7 @@ footer .copy{grid-column:1/-1;padding-top:24px;border-top:1px solid var(--line)}
   .benefits .visual{height:300px}
   .rig:not(.big){--w:min(680px,190vw)}
   .steps .visual{height:210px}
+  .steps .scene{max-width:272px}
   .button.small{padding:0 14px;font-size:14px}
   .frames{display:block}
   .frames article{display:block;margin-bottom:36px}

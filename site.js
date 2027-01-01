@@ -61,7 +61,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   const loops = new IntersectionObserver((entries) => {
     entries.forEach((e) => e.target.classList.toggle('playing', e.isIntersecting));
   });
-  document.querySelectorAll('.scene, .link').forEach((el) => loops.observe(el));
+  document.querySelectorAll('.hero .scene, .link').forEach((el) => loops.observe(el));
 
   // Content below the screen fades in and moves up once. Anything already visible is left alone.
   const reveal = new IntersectionObserver((entries) => {

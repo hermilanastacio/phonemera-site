@@ -165,24 +165,42 @@
   </div>
   <ol class="steps">
     <li>
-      <div class="visual"><div class="file"><img src="assets/icon.png" alt="" width="56" height="56" loading="lazy"><p><b>Phonemera Setup</b>Windows installer, 93 MB</p></div></div>
+      <div class="visual"><div class="laptop"><img src="assets/pairing-window.webp" alt="A Windows laptop with the Phonemera window open, showing a pairing QR code" width="880" height="554" loading="lazy"></div></div>
       <h3>Install Phonemera on Windows</h3>
       <p>Download and install the Phonemera desktop application.</p>
-      <a href="https://github.com/hermilanastacio/phonemera-site/releases/download/v0.1.0/Phonemera.Setup.0.1.0.exe">Download for Windows</a>
+      <a href="https://github.com/hermilanastacio/phonemera-site/releases/download/v0.1.0/Phonemera.Setup.0.1.0.exe">Download for Windows (93 MB)</a>
     </li>
     <li>
-      <div class="visual"><div class="launcher"><img src="assets/icon.png" alt="" width="84" height="84" loading="lazy">Phonemera</div></div>
+      <div class="visual home" role="img" aria-label="An Android phone home screen with the Phonemera app icon highlighted"><div class="launcher">
+        <p>9:41</p>
+        <div><i></i><i></i><i></i><i></i><span><img src="assets/icon.png" alt="" width="52" height="52" loading="lazy">Phonemera</span><i></i><i></i><i></i><i></i></div>
+      </div></div>
       <h3>Open the Android app</h3>
       <p>Launch Phonemera on your Android phone.</p>
       <a data-android-download>Get it on Google Play</a>
     </li>
     <li>
-      <div class="visual shot fill"><img src="assets/app-scan.webp" alt="The Android app scanning the pairing QR code shown on the PC" width="638" height="870" loading="lazy"></div>
+      <div class="visual scan" role="img" aria-label="An Android phone scanning the pairing QR code on a Windows laptop behind it">
+        <div class="laptop"><img src="assets/pairing-window.webp" alt="" width="880" height="554" loading="lazy"></div>
+        <div class="scanner"><img src="assets/app-scan.webp" alt="" width="638" height="870" loading="lazy"></div>
+      </div>
       <h3>Scan to connect</h3>
       <p>Scan the QR code displayed on your Windows PC to pair your devices.</p>
     </li>
     <li>
-      <div class="visual shot wide"><img src="assets/feed.webp" alt="Phone camera view as it appears on the PC" width="1640" height="916" loading="lazy"></div>
+      <!-- Like the hero picture, with a laptop and no motion (site.js animates only the hero). -->
+      <div class="visual">
+      <div class="scene" role="img" aria-label="A Zoom call on a laptop using the Android phone in front of it as the camera">
+        <!-- Illustration made with AI, not a real call. -->
+        <div class="laptop"><img src="assets/zoom-call.webp" alt="" width="1280" height="720" loading="lazy"></div>
+        <svg class="tripod" viewBox="0 0 200 200" aria-hidden="true"><path d="M88 0h24v22H88z" fill="#3A465A"/><path d="M94 20h12v62H94z" fill="#263041"/><path d="M82 76h36v16H82z" rx="4" fill="#3A465A"/><path d="M90 90L36 198M110 90l54 108M100 90v100" stroke="#3A465A" stroke-width="9" stroke-linecap="round"/></svg>
+        <div class="handset"><div class="screen">
+          <img src="assets/feed.webp" alt="" width="1640" height="916" loading="lazy">
+          <span class="badge">LIVE</span>
+          <div class="controls"><span><svg aria-hidden="true"><use href="#i-flip"/></svg></span><span class="rec"></span><span><svg aria-hidden="true"><use href="#i-qr"/></svg></span></div>
+        </div></div>
+      </div>
+      </div>
       <h3>Start creating</h3>
       <p>Select Phonemera as your camera in your preferred video application.</p>
     </li>
