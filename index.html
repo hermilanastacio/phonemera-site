@@ -26,6 +26,7 @@
 <svg hidden>
   <symbol id="i-mark" viewBox="0 0 64 64"><path fill="currentColor" fill-rule="evenodd" d="M32 5.75a26.25 26.25 0 1 1 0 52.5a26.25 26.25 0 1 1 0-52.5zM32 16.4a15.6 15.6 0 1 0 0 31.2a15.6 15.6 0 1 0 0-31.2z"/><circle cx="32" cy="32" r="7.8" fill="currentColor"/></symbol>
   <symbol id="i-windows" viewBox="0 0 16 16"><path fill="currentColor" d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path fill="currentColor" d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67c-.19-.29-.58-.38-.87-.2-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path class="stroke" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
   <symbol id="i-dash" viewBox="0 0 24 24"><path class="stroke" d="M6 12h12"/></symbol>
   <symbol id="i-flip" viewBox="0 0 24 24"><path class="stroke" d="M3 8.5a1.5 1.5 0 0 1 1.5-1.5h2.5l1.8-2.5h6.4L17 7h2.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zM9 12.5a3 3 0 0 1 5.6-1.5M15 13.5a3 3 0 0 1-5.6 1.5M14.8 9.3v1.9h-1.9M9.2 16.7v-1.9h1.9"/></symbol>
@@ -49,8 +50,9 @@
     <h1>Your phone is already a better webcam.</h1>
     <p class="lead">Turn your Android phone into a wireless webcam for your Windows PC. Stream, record, and create using the camera you already own.</p>
     <div class="actions">
-      <a class="button" href="https://github.com/hermilanastacio/phonemera-site/releases/download/v0.1.0/Phonemera.Setup.0.1.0.exe"><svg width="16" height="16" aria-hidden="true"><use href="#i-windows"/></svg>Download for Windows — Free</a>
-      <a class="button ghost" href="#how-it-works">See How It Works</a>
+      <a class="button" href="https://github.com/hermilanastacio/phonemera-site/releases/download/v0.1.0/Phonemera.Setup.0.1.0.exe"><svg width="16" height="16" aria-hidden="true"><use href="#i-windows"/></svg>Download for Windows</a>
+      <!-- Every Android button gets its link from ANDROID_DOWNLOAD_URL at the top of site.js. -->
+      <a class="play" data-android-download><img src="assets/google-play-badge.png" alt="Get it on Google Play" width="564" height="168"></a>
     </div>
     <p class="fine">Free to start · Pro available for ₱497 · One-time payment</p>
     <p class="fine on-phone">On your phone right now? Open this page on your Windows PC to download the desktop app.</p>
@@ -155,9 +157,7 @@
       <div class="visual"><div class="launcher"><img src="assets/icon.png" alt="" width="84" height="84" loading="lazy">Phonemera</div></div>
       <h3>Open the Android app</h3>
       <p>Launch Phonemera on your Android phone.</p>
-      <!-- TODO(Hermil): when the Play Store page is public, replace this <span> with:
-           <a href="https://play.google.com/store/apps/details?id=com.atlasprimecore.phonemera">Get it on Google Play</a> -->
-      <span class="soon">Google Play link coming soon</span>
+      <a data-android-download>Get it on Google Play</a>
     </li>
     <li>
       <div class="visual shot fill"><img src="assets/app-scan.webp" alt="The Android app scanning the pairing QR code shown on the PC" width="638" height="870" loading="lazy"></div>
@@ -253,6 +253,28 @@
     <div><dt>Sound</dt><dd>Video only. Keep using your own microphone.</dd></div>
     <div><dt>Privacy</dt><dd>Encrypted video, sent straight from your phone to your PC. No account, no ads, no cloud server. <a href="privacy.html">Read the privacy policy</a></dd></div>
   </dl>
+</div></section>
+
+<!-- Downloads -->
+<section class="block downloads" id="download"><div class="wrap">
+  <div class="intro center">
+    <h2>Get Phonemera on both devices.</h2>
+    <p>Install it on your PC and your phone, then scan to connect.</p>
+  </div>
+  <div class="apps">
+    <article class="app">
+      <svg aria-hidden="true"><use href="#i-windows"/></svg>
+      <h3>Phonemera for Windows</h3>
+      <p>Adds your phone as a camera on your PC.</p>
+      <a class="button" href="https://github.com/hermilanastacio/phonemera-site/releases/download/v0.1.0/Phonemera.Setup.0.1.0.exe"><svg width="16" height="16" aria-hidden="true"><use href="#i-windows"/></svg>Download for Windows</a>
+    </article>
+    <article class="app">
+      <svg aria-hidden="true"><use href="#i-android"/></svg>
+      <h3>Phonemera for Android</h3>
+      <p>Streams your phone’s camera to your PC.</p>
+      <a class="play" data-android-download><img src="assets/google-play-badge.png" alt="Get it on Google Play" width="564" height="168"></a>
+    </article>
+  </div>
 </div></section>
 
 <!-- 9. FAQ -->

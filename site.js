@@ -1,3 +1,34 @@
+// The one place for the Android link. Every Android button on the site uses it.
+// Put the landing page here now, and the Google Play listing later. Nothing else needs to change.
+const ANDROID_DOWNLOAD_URL = 'https://play.google.com/apps/testing/com.atlasprimecore.phonemera';
+
+const androidLinks = document.querySelectorAll('[data-android-download]');
+if (ANDROID_DOWNLOAD_URL.startsWith('https://')) {
+  androidLinks.forEach((link) => { link.href = ANDROID_DOWNLOAD_URL; });
+} else if (androidLinks.length) {
+  // No link yet: say so instead of opening a broken page.
+  const toast = document.createElement('p');
+  toast.className = 'toast';
+  toast.setAttribute('role', 'status');
+  document.body.append(toast);
+  let timer;
+  const tell = () => {
+    toast.textContent = 'The Android download will be available here soon.';
+    clearTimeout(timer);
+    timer = setTimeout(() => { toast.textContent = ''; }, 5000);
+  };
+  androidLinks.forEach((link) => {
+    link.setAttribute('role', 'button');
+    link.tabIndex = 0;
+    link.addEventListener('click', tell);
+    link.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      e.preventDefault();
+      tell();
+    });
+  });
+}
+
 // Mobile menu (every page).
 const toggle = document.querySelector('.menu-toggle');
 const nav = document.getElementById('nav');
@@ -43,7 +74,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
       );
     });
   });
-  const targets = [...document.querySelectorAll('.block .intro, .link, .video, .benefits article, .steps li, .frames article, .plan, .compat dl, .answers, .close .wrap')]
+  const targets = [...document.querySelectorAll('.block .intro, .link, .video, .benefits article, .steps li, .frames article, .plan, .app, .compat dl, .answers, .close .wrap')]
     .filter((el) => el.getBoundingClientRect().top > innerHeight);
   targets.forEach((el) => { el.classList.add('waiting'); reveal.observe(el); });
   // Keyboard focus and find-in-page must never land on something hidden.
