@@ -74,7 +74,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
       );
     });
   });
-  const targets = [...document.querySelectorAll('.block .intro, .link, .video, .benefits article, .steps li, .frames article, .plan, .app, .compat dl, .answers, .close .wrap')]
+  const targets = [...document.querySelectorAll('.block .intro, .link, .video, .benefits article, .steps li, .frames article, .plans, .app, .compat dl, .answers, .close .wrap')]
     .filter((el) => el.getBoundingClientRect().top > innerHeight);
   targets.forEach((el) => { el.classList.add('waiting'); reveal.observe(el); });
   // Keyboard focus and find-in-page must never land on something hidden.

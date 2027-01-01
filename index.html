@@ -28,7 +28,7 @@
   <symbol id="i-windows" viewBox="0 0 16 16"><path fill="currentColor" d="M0 0h7.5v7.5H0zM8.5 0H16v7.5H8.5zM0 8.5h7.5V16H0zM8.5 8.5H16V16H8.5z"/></symbol>
   <symbol id="i-android" viewBox="0 0 24 24"><path fill="currentColor" d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67c-.19-.29-.58-.38-.87-.2-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path class="stroke" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
-  <symbol id="i-dash" viewBox="0 0 24 24"><path class="stroke" d="M6 12h12"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path class="stroke" d="M7 7l10 10M17 7L7 17"/></symbol>
   <symbol id="i-gear" viewBox="0 0 24 24"><path class="stroke" d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle class="stroke" cx="12" cy="12" r="3"/></symbol>
   <symbol id="i-flip" viewBox="0 0 24 24"><path class="stroke" d="M3 8.5a1.5 1.5 0 0 1 1.5-1.5h2.5l1.8-2.5h6.4L17 7h2.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zM9 12.5a3 3 0 0 1 5.6-1.5M15 13.5a3 3 0 0 1-5.6 1.5M14.8 9.3v1.9h-1.9M9.2 16.7v-1.9h1.9"/></symbol>
   <symbol id="i-qr" viewBox="0 0 24 24"><path class="stroke" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></symbol>
@@ -243,35 +243,21 @@
     <h2>Choose how you create.</h2>
     <p>Start free. Upgrade when you’re ready.</p>
   </div>
-  <div class="plans">
-    <article class="plan">
-      <h3>Free</h3>
-      <p class="price">₱0</p>
-      <p class="sub">Get started</p>
-      <ul>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>480p video streaming</li>
-        <li class="minus"><svg aria-hidden="true"><use href="#i-dash"/></svg>Watermark</li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>No subscription</li>
-      </ul>
-      <a class="button ghost" href="https://github.com/hermilanastacio/phonemera-site/releases/download/v0.1.0/Phonemera.Setup.0.1.0.exe">Download Free</a>
-    </article>
-    <article class="plan best">
-      <p class="tag">Best experience</p>
-      <h3>Pro</h3>
-      <p class="price">₱497</p>
-      <p class="sub">One-time payment</p>
-      <ul>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>1080p Full HD video</li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>720p HD video</li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>No watermark</li>
-        <li><svg aria-hidden="true"><use href="#i-check"/></svg>No recurring subscription</li>
-      </ul>
-      <!-- Pro is sold only inside the Android app (Google Play product phonemera_pro), so this explains how to upgrade.
-           TODO(Hermil): point it at the Play Store page when that is public. -->
-      <a class="button" href="#faq-upgrade">Get Phonemera Pro</a>
-      <p class="fine">You buy Pro inside the Phonemera Android app. Google Play handles the payment.</p>
-    </article>
-  </div>
+  <!-- Pro is sold only inside the Android app (Google Play product phonemera_pro), so nothing here looks like a checkout. -->
+  <table class="plans">
+    <caption class="sr">What Free and Pro include</caption>
+    <thead>
+      <tr><td></td><th scope="col">Free<b>₱0</b><small>Get started</small></th><th scope="col">Pro<b>₱497</b><small>One-time payment</small></th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">480p video</th><td><svg class="yes" role="img" aria-label="Yes"><use href="#i-check"/></svg></td><td><svg class="yes" role="img" aria-label="Yes"><use href="#i-check"/></svg></td></tr>
+      <tr><th scope="row">720p HD video</th><td><svg class="no" role="img" aria-label="No"><use href="#i-x"/></svg></td><td><svg class="yes" role="img" aria-label="Yes"><use href="#i-check"/></svg></td></tr>
+      <tr><th scope="row">1080p Full HD video</th><td><svg class="no" role="img" aria-label="No"><use href="#i-x"/></svg></td><td><svg class="yes" role="img" aria-label="Yes"><use href="#i-check"/></svg></td></tr>
+      <tr><th scope="row">No watermark</th><td><svg class="no" role="img" aria-label="No"><use href="#i-x"/></svg></td><td><svg class="yes" role="img" aria-label="Yes"><use href="#i-check"/></svg></td></tr>
+      <tr><th scope="row">No subscription</th><td><svg class="yes" role="img" aria-label="Yes"><use href="#i-check"/></svg></td><td><svg class="yes" role="img" aria-label="Yes"><use href="#i-check"/></svg></td></tr>
+      <tr><th scope="row">Where to get it</th><td><a href="#download">Download here</a></td><td>Upgrade in the app</td></tr>
+    </tbody>
+  </table>
 </div></section>
 
 <!-- 8. Compatibility -->
@@ -343,10 +329,10 @@
 </main>
 
 <footer><div class="wrap">
-  <div><a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34" loading="lazy">Phonemera</a><p>Turns your Android phone into a wireless webcam for your Windows PC. Now in beta.</p></div>
+  <div><a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34" loading="lazy">Phonemera</a><p>Turns your Android phone into a wireless webcam for your Windows PC.</p></div>
   <nav aria-label="Product"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="https://github.com/hermilanastacio/phonemera-site/releases/download/v0.1.0/Phonemera.Setup.0.1.0.exe">Download</a></nav>
-  <!-- TODO(Hermil): write terms.html, then replace the <span> with <a href="terms.html">Terms of Service</a>. -->
-  <nav aria-label="Legal and support"><a href="privacy.html">Privacy Policy</a><span>Terms of Service (coming soon)</span><a href="mailto:dev.hermil@gmail.com">Contact and support</a></nav>
+  <!-- TODO(Hermil): write terms.html, then add <a href="terms.html">Terms of Service</a> after Privacy Policy. -->
+  <nav aria-label="Legal and support"><a href="privacy.html">Privacy Policy</a><a href="mailto:dev.hermil@gmail.com">Contact and support</a></nav>
   <p class="copy">© 2027 Atlas Prime Core</p>
 </div></footer>
 </body>
