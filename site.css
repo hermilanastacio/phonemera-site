@@ -107,17 +107,42 @@ video.video{padding:0;border-style:solid}
 .benefits p,.steps p{color:var(--text2)}
 .benefits h3+p,.steps h3+p{margin-top:6px}
 .shot{place-items:start center}
-.benefits .shot img{width:215px;margin-top:36px;border:1px solid var(--edge);border-bottom:0;border-radius:30px 30px 0 0}
-.benefits article:nth-child(3) img{width:330px}
-.picker{width:min(330px,100% - 40px);padding:10px;border:1px solid var(--line);border-radius:14px;background:var(--raised);font-weight:500}
-.picker p{padding:6px 12px;font-size:14px}
-.picker div{display:flex;align-items:center;gap:12px;padding:13px 12px;border-radius:9px;color:var(--text2)}
+.benefits .visual{position:relative}
+/* The hero phone again: .rig stands in for the .scene, so the same cqw sizes work. */
+.rig{--w:780px;position:absolute;top:36px;left:calc(50% - var(--w)*.195);width:var(--w);container-type:inline-size}
+.rig .handset{top:0}
+.rig .tripod{top:18cqw}
+.rig.big{--w:min(1230px,(100% - 32px)/.39);top:50%}
+.big .handset{translate:0 -50%}
+.big .badge{padding:.45cqw .85cqw;border-radius:.5cqw;font-size:.95cqw}
+.big .controls{gap:1.3cqw;bottom:.9cqw}
+.big .controls span{width:2.3cqw;height:2.3cqw}
+.big .controls svg{width:1.3cqw;height:1.3cqw}
+.big .controls .rec{width:3cqw;height:3cqw}
+.big .rec::after{width:1.1cqw;height:1.1cqw}
+.gear{position:absolute;top:.8cqw;right:1.2cqw;display:grid;place-items:center;width:3cqw;height:3cqw;border:1px solid var(--live);border-radius:50%;background:#16352F;color:var(--live)}
+.gear svg{width:1.7cqw;height:1.7cqw}
+.quality{position:absolute;top:4.2cqw;right:1.2cqw;width:10.5cqw;padding:.4cqw;border:1px solid var(--line);border-radius:1cqw;background:var(--panel)}
+.quality p{padding:.3cqw .6cqw;font-size:.7cqw;letter-spacing:.08em;text-transform:uppercase}
+.quality div{display:flex;align-items:center;justify-content:space-between;height:2.8cqw;padding-inline:.6cqw;border-radius:.6cqw}
+.quality span{color:var(--text2);font-size:.75cqw;line-height:1.25}
+.quality b{display:block;color:var(--text);font:600 1.1cqw/1.2 var(--display)}
+.quality .on{background:var(--tint)}
+.quality .on b,.quality svg{color:var(--live)}
+.quality svg{width:1.2cqw;height:1.2cqw}
+/* The whole call window, with a small camera menu beside the speaker. */
+.call{position:relative;width:calc(100% - 24px);max-width:540px;container-type:inline-size}
+.call img{width:100%;border:1px solid var(--edge);border-radius:10px}
+.picker{position:absolute;left:2cqw;bottom:8cqw;width:31cqw;padding:.8cqw;border:1px solid var(--edge);border-radius:1.8cqw;background:var(--raised);box-shadow:0 2cqw 5cqw #000000B3;font-size:2.1cqw;font-weight:500;line-height:1.3}
+.picker::after{content:"";position:absolute;left:9.6cqw;bottom:-1cqw;width:2cqw;height:2cqw;background:var(--raised);rotate:45deg}
+.picker p{padding:.6cqw 1.2cqw;font-size:1.9cqw}
+.picker div{display:flex;align-items:center;gap:1.4cqw;padding:1.2cqw;border-radius:1.2cqw;color:var(--text2);white-space:nowrap}
 .picker .on{background:var(--tint);color:var(--text)}
-.picker svg,.picker i{width:20px;height:20px;color:var(--live)}
-.picker i{border:2px solid var(--edge);border-radius:50%}
+.picker svg,.picker i{flex:none;width:2.6cqw;height:2.6cqw;color:var(--live)}
+.picker i{border:1px solid var(--text2);border-radius:50%}
 .picker .tick{margin-left:auto}
-.zero{max-width:15em;text-wrap:balance;text-align:center}
-.zero b{display:block;color:var(--live);font:700 112px/1.1 var(--display);letter-spacing:-.04em}
+.wallet{width:min(320px,80%)}
+.wallet text{fill:#04150D;font:700 28px var(--display)}
 
 /* 5. Steps */
 .how-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:40px;align-items:center;margin-bottom:56px}
@@ -290,6 +315,7 @@ footer .copy{grid-column:1/-1;padding-top:24px;border-top:1px solid var(--line)}
   .benefits,.steps,.plans{grid-template-columns:minmax(0,1fr)}
   .benefits{gap:44px}
   .benefits .visual{height:300px}
+  .rig:not(.big){--w:min(680px,190vw)}
   .steps .visual{height:210px}
   .button.small{padding:0 14px;font-size:14px}
   .frames{display:block}

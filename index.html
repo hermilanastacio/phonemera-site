@@ -29,6 +29,7 @@
   <symbol id="i-android" viewBox="0 0 24 24"><path fill="currentColor" d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85-.29-.15-.65-.06-.83.22l-1.88 3.24a11.46 11.46 0 0 0-8.94 0L5.65 5.67c-.19-.29-.58-.38-.87-.2-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path class="stroke" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
   <symbol id="i-dash" viewBox="0 0 24 24"><path class="stroke" d="M6 12h12"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path class="stroke" d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle class="stroke" cx="12" cy="12" r="3"/></symbol>
   <symbol id="i-flip" viewBox="0 0 24 24"><path class="stroke" d="M3 8.5a1.5 1.5 0 0 1 1.5-1.5h2.5l1.8-2.5h6.4L17 7h2.5A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5zM9 12.5a3 3 0 0 1 5.6-1.5M15 13.5a3 3 0 0 1-5.6 1.5M14.8 9.3v1.9h-1.9M9.2 16.7v-1.9h1.9"/></symbol>
   <symbol id="i-qr" viewBox="0 0 24 24"><path class="stroke" d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2h-2zM18 18h2v2h-2zM14 18h2M18 14h2"/></symbol>
 </svg>
@@ -99,26 +100,44 @@
   </div>
   <div class="benefits">
     <article>
-      <div class="visual shot"><img src="assets/app-live.webp" alt="The Phonemera Android app streaming, with flip, stop and pair buttons" width="560" height="1209" loading="lazy"></div>
+      <div class="visual" role="img" aria-label="An Android phone on a tripod, streaming with the Phonemera app"><div class="rig">
+        <svg class="tripod" viewBox="0 0 200 200" aria-hidden="true"><path d="M88 0h24v22H88z" fill="#3A465A"/><path d="M94 20h12v62H94z" fill="#263041"/><path d="M82 76h36v16H82z" rx="4" fill="#3A465A"/><path d="M90 90L36 198M110 90l54 108M100 90v100" stroke="#3A465A" stroke-width="9" stroke-linecap="round"/></svg>
+        <div class="handset"><div class="screen"><img src="assets/feed.webp" alt="" width="1640" height="916" loading="lazy"><span class="badge">LIVE</span><div class="controls"><span><svg aria-hidden="true"><use href="#i-flip"/></svg></span><span class="rec"></span><span><svg aria-hidden="true"><use href="#i-qr"/></svg></span></div></div></div>
+      </div></div>
       <h3>Use your phone camera</h3>
       <p>Put your existing Android camera to work as your PC webcam.</p>
     </article>
     <article>
-      <div class="visual"><div class="picker">
-        <p>Camera</p>
+      <!-- Illustration, not a real call or a real Zoom menu. -->
+      <div class="visual" role="img" aria-label="A Zoom call on a PC with the camera list open and Phonemera selected"><div class="call"><img src="assets/zoom-call.webp" alt="" width="1280" height="720" loading="lazy"><div class="picker">
+        <p>Select a camera</p>
         <div class="on"><svg aria-hidden="true"><use href="#i-mark"/></svg>Phonemera<svg class="tick" aria-hidden="true"><use href="#i-check"/></svg></div>
         <div><i></i>Built-in webcam</div>
-      </div></div>
+        <div><i></i>Logitech HD webcam</div>
+      </div></div></div>
       <h3>Create on your PC</h3>
       <p>Bring your phone camera into your desktop workflow for recording, streaming, and video calls.</p>
     </article>
     <article>
-      <div class="visual shot"><img src="assets/app-quality.webp" alt="The video quality menu in the Android app: 1080p and 720p are marked Pro, 480p is selected" width="638" height="610" loading="lazy"></div>
+      <!-- The app's quality menu as a Pro user sees it. -->
+      <div class="visual" role="img" aria-label="The Phonemera app on an Android phone with the video quality menu open and 1080p Full HD selected"><div class="rig big">
+        <div class="handset"><div class="screen"><img src="assets/feed.webp" alt="" width="1640" height="916" loading="lazy"><span class="badge">LIVE</span><div class="controls"><span><svg aria-hidden="true"><use href="#i-flip"/></svg></span><span class="rec"></span><span><svg aria-hidden="true"><use href="#i-qr"/></svg></span></div>
+          <span class="gear"><svg aria-hidden="true"><use href="#i-gear"/></svg></span>
+          <div class="quality"><p>Video quality</p><div class="on"><span><b>1080p</b>Full HD</span><svg aria-hidden="true"><use href="#i-check"/></svg></div><div><span><b>720p</b>HD</span></div><div><span><b>480p</b>Lightest</span></div></div>
+        </div></div>
+      </div></div>
       <h3>Go up to Full HD</h3>
       <p>Unlock 1080p Full HD video with Phonemera Pro.</p>
     </article>
     <article>
-      <div class="visual"><p class="zero"><b>₱0</b>to start with the phone in your pocket</p></div>
+      <div class="visual"><svg class="wallet" viewBox="0 0 320 240" role="img" aria-label="A wallet full of peso bills, crossed out">
+        <g stroke="#0A0E14" stroke-width="3"><g transform="rotate(-9 130 90)"><rect x="66" y="34" width="150" height="86" rx="8" fill="#1C9F68"/><circle cx="141" cy="70" r="20" fill="#2BF59B"/></g><g transform="rotate(5 190 90)"><rect x="104" y="42" width="150" height="86" rx="8" fill="#22C47E"/><circle cx="179" cy="76" r="20" fill="#6BFFC0"/></g></g>
+        <text x="180" y="86" text-anchor="middle">₱</text>
+        <rect x="44" y="94" width="232" height="128" rx="20" fill="#263041" stroke="#4A5870" stroke-width="3"/>
+        <path d="M58 112h204" stroke="#4A5870" stroke-width="3" stroke-dasharray="8 7"/>
+        <path d="M284 138h-50a22 22 0 0 0 0 44h50z" fill="#3A465A" stroke="#4A5870" stroke-width="3"/><circle cx="236" cy="160" r="7" fill="#2BF59B"/>
+        <path d="M34 222L286 18" stroke="#0A0E14" stroke-width="24" stroke-linecap="round"/><path d="M34 222L286 18" stroke="#D92D3A" stroke-width="12" stroke-linecap="round"/>
+      </svg></div>
       <h3>Skip another purchase</h3>
       <p>Start with the phone you already own instead of buying another webcam.</p>
     </article>
